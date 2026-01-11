@@ -1,0 +1,14 @@
+{
+    "name": "GhostBuster",
+    "description": "Detects invisible users and allows checking detailed activity status.",
+    "authors": [
+        {
+            "name": "DerMarsi",
+            "id": "0"
+        }
+    ],
+    "main": "index.js",
+    "vendetta": {
+        "icon": "ic_activity"
+    }
+}
